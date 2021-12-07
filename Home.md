@@ -1,1 +1,1 @@
-Welcome to the ShellCodeLoaderCSharp wiki!
+This wiki explains how injections' techniques work.
